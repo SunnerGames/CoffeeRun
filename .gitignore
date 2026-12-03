@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+.kotlin/
+.toolchain/
+**/build/
+local.properties
+*.iml
+*.apk
+/CoffeeRun-for-*.zip
+/run-coffeerun.cmd
+/run-coffeerun.ps1
